@@ -4,53 +4,51 @@ A new age very limited streetwear brand.
 
 ## Design Philosophy
 
-**Core Constraints:**
-- Pure black background (#000000)
-- White primary text with selective glow effects
-- Grey secondary text
-- Red accent color (impact only)
-- Brutalist, modern, high-fashion typography
-- Edgy, aggressive, exclusive, minimal tone
+**Core Principles:**
+- Pure black and white color palette
+- Clean, refined typography
+- Minimal, intentional animations
+- Luxury streetwear aesthetic
+- Editorial, high-fashion inspired
+
+**Inspired by:** namedcollective.com
 
 ## Site Structure
 
-1. **Landing Page** - Pure navigation with ambient motion
-2. **Shop** - Minimal product grid with hover reveals
-3. **Gallery** - Editorial layout with scroll animations
-4. **About** - Manifesto-style typography
-5. **Contact (Reach)** - Raw, intentional form
+1. **Landing Page** - Centered brand name with minimal navigation
+2. **Shop** - Clean 3-column grid layout (Instagram-style)
+3. **Gallery** - Editorial imagery with scroll reveals
+4. **About** - Minimal manifesto typography
+5. **Contact** - Simple form with direct methods
 
 ## Features
 
-- Custom cursor with glow effect
-- Noise and grain overlays for texture
 - Smooth page transitions
-- Scroll-based reveals
-- Glitch hover effects
-- Product hover interactions
-- Ambient background animations
-- Form validation with feedback
+- Scroll-based fade-in reveals
+- Clean hover states (opacity)
+- Minimal form validation
+- Responsive grid layouts
 
 ## Typography
 
-- Primary: Oswald
-- Display: Anton
-- Heavy: Bebas Neue
-- Impact: Archivo Black
+- Primary: Inter
+- Display: Space Grotesk
+- Weight: 300-600 (never bold by default)
+- Letter-spacing: refined and intentional
 
-## Motion & Animation
+## Animations
 
-- Smooth transitions (0.4s cubic-bezier)
-- Fade-in reveals on scroll
-- Glitch effects on interaction
-- Parallax scrolling in gallery
-- Hover-driven distortions
+- Simple fade-ins (0.6s ease)
+- Subtle opacity changes (0.3s ease)
+- No glitch, flicker, or distortion
+- No looping effects
+- No attention-seeking behavior
 
 ## Technical Stack
 
 - Pure HTML5
 - CSS3 with custom properties
-- Vanilla JavaScript (no dependencies)
+- Vanilla JavaScript (minimal)
 - Responsive design
 - Performance optimized
 
@@ -67,4 +65,4 @@ No build process required. Simply open `index.html` in a modern browser.
 
 ---
 
-**NO MASS PRODUCTION. NO FOLLOWERS. ONLY CHAOS.**
+**VERY LIMITED QUANTITIES**
