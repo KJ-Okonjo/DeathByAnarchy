@@ -3,69 +3,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="DEATHBYANARCHY. - Shop Limited Collection">
+    <meta name="description" content="DEATHBYANARCHY. - Shop Collection">
     <title>SHOP - DEATHBYANARCHY.</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="shop-page">
     <header class="site-header">
+        <div class="header-left">
+            <div class="menu-toggle" id="menuToggle">☰</div>
+        </div>
         <a href="index.html" class="brand-link">DEATHBYANARCHY.</a>
-        <nav class="header-nav">
-            <a href="shop.html" class="header-link active">SHOP</a>
-            <a href="gallery.html" class="header-link">GALLERY</a>
-            <a href="about.html" class="header-link">ABOUT</a>
-            <a href="contact.html" class="header-link">CONTACT</a>
-        </nav>
+        <div class="header-right">
+            <span class="header-icon">🔍</span>
+            <span class="header-icon">♡</span>
+            <span class="header-icon">👤</span>
+            <span class="header-icon">🛒</span>
+        </div>
     </header>
+    
+    <div class="side-menu" id="sideMenu">
+        <div class="menu-close" id="menuClose">×</div>
+        <div class="menu-content">
+            <nav class="menu-categories">
+                <a href="shop.html" class="menu-category">SHIRTS</a>
+                <a href="shop.html" class="menu-category">TROUSERS</a>
+                <a href="shop.html" class="menu-category">JACKETS</a>
+                <a href="shop.html" class="menu-category">ACCESSORIES</a>
+            </nav>
+        </div>
+    </div>
+    
+    <div class="menu-overlay" id="menuOverlay"></div>
     
     <main class="shop-container">
         <div class="products-grid">
             <div class="product-card">
                 <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&h=1000&fit=crop" alt="CHAOS HOODIE">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=800&fit=crop" alt="CHAOS HOODIE">
+                    <div class="wishlist-icon">+</div>
                 </div>
-                <h3 class="product-name">CHAOS HOODIE</h3>
-                <p class="product-price">£180</p>
+                <div class="product-info">
+                    <h3 class="product-name">CHAOS HOODIE</h3>
+                    <p class="product-price">£180</p>
+                </div>
             </div>
             
             <div class="product-card">
                 <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&h=1000&fit=crop" alt="VOID TEE">
+                    <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&h=800&fit=crop" alt="VOID TEE">
+                    <div class="wishlist-icon">+</div>
                 </div>
-                <h3 class="product-name">VOID TEE</h3>
-                <p class="product-price">£85</p>
+                <div class="product-info">
+                    <h3 class="product-name">VOID TEE</h3>
+                    <p class="product-price">£85</p>
+                </div>
             </div>
             
             <div class="product-card">
                 <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&h=1000&fit=crop" alt="DISORDER CARGO">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=800&fit=crop" alt="DISORDER CARGO">
+                    <div class="wishlist-icon">+</div>
                 </div>
-                <h3 class="product-name">DISORDER CARGO</h3>
-                <p class="product-price">£220</p>
+                <div class="product-info">
+                    <h3 class="product-name">DISORDER CARGO</h3>
+                    <p class="product-price">£220</p>
+                </div>
             </div>
             
             <div class="product-card">
                 <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=800&h=1000&fit=crop" alt="ANARCHY JACKET">
+                    <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=600&h=800&fit=crop" alt="ANARCHY JACKET">
+                    <div class="wishlist-icon">+</div>
                 </div>
-                <h3 class="product-name">ANARCHY JACKET</h3>
-                <p class="product-price">£340</p>
+                <div class="product-info">
+                    <h3 class="product-name">ANARCHY JACKET</h3>
+                    <p class="product-price">£340</p>
+                </div>
             </div>
             
             <div class="product-card">
                 <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=800&h=1000&fit=crop" alt="ENTROPY SHORTS">
+                    <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&h=800&fit=crop" alt="ENTROPY SHORTS">
+                    <div class="wishlist-icon">+</div>
                 </div>
-                <h3 class="product-name">ENTROPY SHORTS</h3>
-                <p class="product-price">£145</p>
+                <div class="product-info">
+                    <h3 class="product-name">ENTROPY SHORTS</h3>
+                    <p class="product-price">£145</p>
+                </div>
             </div>
             
             <div class="product-card">
                 <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800&h=1000&fit=crop" alt="REBELLION LONG SLEEVE">
+                    <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&h=800&fit=crop" alt="REBELLION LS">
+                    <div class="wishlist-icon">+</div>
                 </div>
-                <h3 class="product-name">REBELLION LONG SLEEVE</h3>
-                <p class="product-price">£95</p>
+                <div class="product-info">
+                    <h3 class="product-name">REBELLION LS</h3>
+                    <p class="product-price">£95</p>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=800&fit=crop" alt="STORM VEST">
+                    <div class="wishlist-icon">+</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">STORM VEST</h3>
+                    <p class="product-price">£125</p>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&h=800&fit=crop" alt="REVOLT PANTS">
+                    <div class="wishlist-icon">+</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">REVOLT PANTS</h3>
+                    <p class="product-price">£195</p>
+                </div>
             </div>
         </div>
     </main>

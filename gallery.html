@@ -9,55 +9,88 @@
 </head>
 <body class="gallery-page">
     <header class="site-header">
+        <div class="header-left">
+            <div class="menu-toggle" id="menuToggle">☰</div>
+        </div>
         <a href="index.html" class="brand-link">DEATHBYANARCHY.</a>
-        <nav class="header-nav">
-            <a href="shop.html" class="header-link">SHOP</a>
-            <a href="gallery.html" class="header-link active">GALLERY</a>
-            <a href="about.html" class="header-link">ABOUT</a>
-            <a href="contact.html" class="header-link">CONTACT</a>
-        </nav>
+        <div class="header-right">
+            <span class="header-icon">🔍</span>
+            <span class="header-icon">♡</span>
+            <span class="header-icon">👤</span>
+            <span class="header-icon">🛒</span>
+        </div>
     </header>
     
+    <div class="side-menu" id="sideMenu">
+        <div class="menu-close" id="menuClose">×</div>
+        <div class="menu-content">
+            <nav class="menu-categories">
+                <a href="shop.html" class="menu-category">SHIRTS</a>
+                <a href="shop.html" class="menu-category">TROUSERS</a>
+                <a href="shop.html" class="menu-category">JACKETS</a>
+                <a href="shop.html" class="menu-category">ACCESSORIES</a>
+            </nav>
+        </div>
+    </div>
+    
+    <div class="menu-overlay" id="menuOverlay"></div>
+    
     <main class="gallery-container">
-        <div class="gallery-block" data-scroll="reveal">
-            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1400&h=900&fit=crop" alt="Collection 01">
-            <div class="gallery-caption">COLLECTION 01 / CHAOS</div>
-        </div>
-        
-        <div class="gallery-block split" data-scroll="reveal">
-            <div class="gallery-half">
-                <img src="https://images.unsplash.com/photo-1558769132-cb1aea3c0b98?w=700&h=900&fit=crop" alt="Detail 01">
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=600&fit=crop" alt="Gallery 1">
             </div>
-            <div class="gallery-half">
-                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700&h=900&fit=crop" alt="Detail 02">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1558769132-cb1aea3c0b98?w=400&h=600&fit=crop" alt="Gallery 2">
             </div>
-        </div>
-        
-        <div class="gallery-block large" data-scroll="reveal">
-            <img src="https://images.unsplash.com/photo-1490077476659-095159692ab5?w=1600&h=1000&fit=crop" alt="Campaign 01">
-            <div class="gallery-caption">DISORDER CAMPAIGN</div>
-        </div>
-        
-        <div class="gallery-block" data-scroll="reveal">
-            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1400&h=900&fit=crop" alt="Collection 02">
-        </div>
-        
-        <div class="gallery-block split" data-scroll="reveal">
-            <div class="gallery-half">
-                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700&h=900&fit=crop" alt="Detail 03">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&h=600&fit=crop" alt="Gallery 3">
             </div>
-            <div class="gallery-half">
-                <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=700&h=900&fit=crop" alt="Detail 04">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1490077476659-095159692ab5?w=400&h=600&fit=crop" alt="Gallery 4">
             </div>
-        </div>
-        
-        <div class="gallery-block large" data-scroll="reveal">
-            <img src="https://images.unsplash.com/photo-1523381140794-a1eef18a37c7?w=1600&h=1000&fit=crop" alt="Campaign 02">
-            <div class="gallery-caption">VOID EDITORIAL</div>
-        </div>
-        
-        <div class="gallery-block" data-scroll="reveal">
-            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1400&h=900&fit=crop" alt="Collection 03">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=600&fit=crop" alt="Gallery 5">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=600&fit=crop" alt="Gallery 6">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=400&h=600&fit=crop" alt="Gallery 7">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1523381140794-a1eef18a37c7?w=400&h=600&fit=crop" alt="Gallery 8">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=600&fit=crop" alt="Gallery 9">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1558769132-cb1aea3c0b98?w=400&h=600&fit=crop" alt="Gallery 10">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&h=600&fit=crop" alt="Gallery 11">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1490077476659-095159692ab5?w=400&h=600&fit=crop" alt="Gallery 12">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=600&fit=crop" alt="Gallery 13">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=600&fit=crop" alt="Gallery 14">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=400&h=600&fit=crop" alt="Gallery 15">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1523381140794-a1eef18a37c7?w=400&h=600&fit=crop" alt="Gallery 16">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=600&fit=crop" alt="Gallery 17">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1558769132-cb1aea3c0b98?w=400&h=600&fit=crop" alt="Gallery 18">
+            </div>
         </div>
     </main>
     

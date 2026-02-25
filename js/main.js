@@ -1,34 +1,42 @@
 // ===================================
 // DEATHBYANARCHY. - Main JavaScript
-// Minimal Luxury Interactions
+// Underground Luxury Streetwear
 // ===================================
 
 document.addEventListener('DOMContentLoaded', function() {
-    initScrollReveal();
+    initMenu();
     initFormHandlers();
     initPageTransitions();
 });
 
 // ===================================
-// SCROLL REVEAL ANIMATIONS
+// MENU FUNCTIONALITY
 // ===================================
-function initScrollReveal() {
-    const revealElements = document.querySelectorAll('[data-scroll="reveal"], [data-reveal], .statement, .gallery-block');
+function initMenu() {
+    const menuToggle = document.getElementById('menuToggle');
+    const menuClose = document.getElementById('menuClose');
+    const sideMenu = document.getElementById('sideMenu');
+    const menuOverlay = document.getElementById('menuOverlay');
     
-    const observerOptions = {
-        threshold: 0.2,
-        rootMargin: '0px 0px -50px 0px'
-    };
-    
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-            }
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            sideMenu.classList.add('active');
+            menuOverlay.classList.add('active');
         });
-    }, observerOptions);
+    }
     
-    revealElements.forEach(el => observer.observe(el));
+    if (menuClose) {
+        menuClose.addEventListener('click', closeMenu);
+    }
+    
+    if (menuOverlay) {
+        menuOverlay.addEventListener('click', closeMenu);
+    }
+    
+    function closeMenu() {
+        if (sideMenu) sideMenu.classList.remove('active');
+        if (menuOverlay) menuOverlay.classList.remove('active');
+    }
 }
 
 // ===================================
@@ -78,19 +86,19 @@ function initPageTransitions() {
             
             e.preventDefault();
             
-            document.body.style.transition = 'opacity 0.3s ease';
+            document.body.style.transition = 'opacity 0.2s ease';
             document.body.style.opacity = '0';
             
             setTimeout(() => {
                 window.location.href = href;
-            }, 300);
+            }, 200);
         });
     });
     
     window.addEventListener('load', () => {
         document.body.style.opacity = '0';
         setTimeout(() => {
-            document.body.style.transition = 'opacity 0.4s ease';
+            document.body.style.transition = 'opacity 0.3s ease';
             document.body.style.opacity = '1';
         }, 50);
     });
@@ -99,5 +107,5 @@ function initPageTransitions() {
 // ===================================
 // CONSOLE BRANDING
 // ===================================
-console.log('%cDEATHBYANARCHY.', 'font-size: 24px; font-weight: 400; color: #ffffff; letter-spacing: 2px;');
-console.log('%cVERY LIMITED QUANTITIES', 'font-size: 12px; color: #999999;');
+console.log('%cDEATHBYANARCHY.', 'font-size: 20px; font-weight: 400; color: #ffffff;');
+console.log('%cVERY LIMITED QUANTITIES', 'font-size: 10px; color: #999999;');

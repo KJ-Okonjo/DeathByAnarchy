@@ -9,19 +9,36 @@
 </head>
 <body class="contact-page">
     <header class="site-header">
+        <div class="header-left">
+            <div class="menu-toggle" id="menuToggle">☰</div>
+        </div>
         <a href="index.html" class="brand-link">DEATHBYANARCHY.</a>
-        <nav class="header-nav">
-            <a href="shop.html" class="header-link">SHOP</a>
-            <a href="gallery.html" class="header-link">GALLERY</a>
-            <a href="about.html" class="header-link">ABOUT</a>
-            <a href="contact.html" class="header-link active">CONTACT</a>
-        </nav>
+        <div class="header-right">
+            <span class="header-icon">🔍</span>
+            <span class="header-icon">♡</span>
+            <span class="header-icon">👤</span>
+            <span class="header-icon">🛒</span>
+        </div>
     </header>
+    
+    <div class="side-menu" id="sideMenu">
+        <div class="menu-close" id="menuClose">×</div>
+        <div class="menu-content">
+            <nav class="menu-categories">
+                <a href="shop.html" class="menu-category">SHIRTS</a>
+                <a href="shop.html" class="menu-category">TROUSERS</a>
+                <a href="shop.html" class="menu-category">JACKETS</a>
+                <a href="shop.html" class="menu-category">ACCESSORIES</a>
+            </nav>
+        </div>
+    </div>
+    
+    <div class="menu-overlay" id="menuOverlay"></div>
     
     <main class="contact-container">
         <div class="contact-intro">
-            <h1 data-reveal>REACH US.</h1>
-            <p class="grey-text" data-reveal>IF YOU NEED TO.</p>
+            <h1>REACH US.</h1>
+            <p class="grey-text">IF YOU NEED TO.</p>
         </div>
         
         <form class="contact-form" id="contactForm">
